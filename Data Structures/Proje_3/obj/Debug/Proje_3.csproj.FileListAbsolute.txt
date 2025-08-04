@@ -1,0 +1,14 @@
+C:\Users\maher\Desktop\C#\Proje_3\bin\Debug\Proje_3.exe.config
+C:\Users\maher\Desktop\C#\Proje_3\bin\Debug\Proje_3.exe
+C:\Users\maher\Desktop\C#\Proje_3\bin\Debug\Proje_3.pdb
+C:\Users\maher\Desktop\C#\Proje_3\obj\Debug\Proje_3.csproj.AssemblyReference.cache
+C:\Users\maher\Desktop\C#\Proje_3\obj\Debug\Proje_3.csproj.CoreCompileInputs.cache
+C:\Users\maher\Desktop\C#\Proje_3\obj\Debug\Proje_3.exe
+C:\Users\maher\Desktop\C#\Proje_3\obj\Debug\Proje_3.pdb
+C:\Users\maher\Desktop\Proje_3\bin\Debug\Proje_3.exe.config
+C:\Users\maher\Desktop\Proje_3\bin\Debug\Proje_3.exe
+C:\Users\maher\Desktop\Proje_3\bin\Debug\Proje_3.pdb
+C:\Users\maher\Desktop\Proje_3\obj\Debug\Proje_3.csproj.AssemblyReference.cache
+C:\Users\maher\Desktop\Proje_3\obj\Debug\Proje_3.csproj.CoreCompileInputs.cache
+C:\Users\maher\Desktop\Proje_3\obj\Debug\Proje_3.exe
+C:\Users\maher\Desktop\Proje_3\obj\Debug\Proje_3.pdb
